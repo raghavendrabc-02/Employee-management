@@ -1,0 +1,18 @@
+[
+    {
+        "employee_id": 1001,
+        "name": "raghu",
+        "age": 26,
+        "department": "hr",
+        "salary": 100000.0,
+        "created_at": "2026-08-18 18:45:06"
+    },
+    {
+        "employee_id": 1002,
+        "name": "naveen",
+        "age": 26,
+        "department": "sd",
+        "salary": 100000.0,
+        "created_at": "2026-08-18 18:45:36"
+    }
+]
